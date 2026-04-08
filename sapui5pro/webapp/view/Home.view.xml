@@ -1,0 +1,20 @@
+<mvc:View controllerName="sapui5pro.controller.Home"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+          <content>
+            <SearchField id="searchField" placeholder="Search" search="onSearch"></SearchField>
+
+            <List id="productList" items="{/products}">
+                <StandardListItem 
+                    title="{productName}"
+                    description="{price}"
+                    press=".onItemPress"
+                    type="Navigation"
+                />
+            </List>
+          
+        </content>
+
+    </Page>
+</mvc:View>

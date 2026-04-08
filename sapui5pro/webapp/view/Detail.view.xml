@@ -1,0 +1,10 @@
+<mvc:View controllerName="sapui5pro.controller.Detail"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="pag" title="{i18n>title}" showNavButton="true" navButtonPress=".onNavBack">
+        <ObjectHeader title="{products>name}"/>
+        <Text text="{products>role}"></Text>
+        
+    </Page>
+
+</mvc:View>
